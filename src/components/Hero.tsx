@@ -23,14 +23,14 @@ export const Hero = () => {
         }}
       />
 
-      <div className="container mx-auto px-6 md:px-8 lg:px-12 relative z-10">
+      <div className="container mx-auto px-4 md:px-8 lg:px-12 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Column - Text Content */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="max-w-2xl"
+            className="max-w-2xl mx-auto lg:mx-0"
           >
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -55,10 +55,10 @@ export const Hero = () => {
               and dedicated support every step of the way.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-4">
+            <div className="flex flex-col sm:flex-row gap-4 w-full">
               <Button 
                 size="lg" 
-                className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-6 md:px-8 py-5 md:py-6 text-base md:text-lg group"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-6 md:px-8 py-5 md:py-6 text-base md:text-lg group w-full sm:w-auto"
               >
                 Get Started
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -66,7 +66,7 @@ export const Hero = () => {
               <Button 
                 size="lg" 
                 variant="outline" 
-                className="border-primary/50 hover:bg-primary/10 text-foreground font-semibold px-6 md:px-8 py-5 md:py-6 text-base md:text-lg"
+                className="border-primary/50 hover:bg-primary/10 text-foreground font-semibold px-6 md:px-8 py-5 md:py-6 text-base md:text-lg w-full sm:w-auto"
               >
                 View Rates
               </Button>
@@ -78,7 +78,7 @@ export const Hero = () => {
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
-            className="w-full"
+            className="w-full max-w-2xl mx-auto lg:mx-0"
           >
             <LiveRates />
           </motion.div>
