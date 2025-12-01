@@ -1,73 +1,123 @@
-# Welcome to your Lovable project
+# GemEx OTC Desk - Landing Page
 
-## Project info
+A premium, institutional-grade cryptocurrency OTC trading desk landing page built with React, TypeScript, Tailwind CSS, and Framer Motion.
 
-**URL**: https://lovable.dev/projects/2450d918-cd10-442a-8197-272a688fb3cb
+## 🚀 Features
 
-## How can I edit this code?
+- **Dark Mode First Design** - Premium dark theme with frosted glass effects
+- **Animated Components** - Smooth scroll animations and micro-interactions using Framer Motion
+- **Live Market Rates** - Real-time display of crypto trading pairs with animated updates
+- **Institutional Aesthetics** - High-tech, professional design targeting serious traders
+- **Responsive Layout** - Fully optimized for desktop, tablet, and mobile devices
+- **SEO Optimized** - Semantic HTML and meta tags for better search visibility
 
-There are several ways of editing your application.
+## 🎨 Design System
 
-**Use Lovable**
+### Color Palette
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/2450d918-cd10-442a-8197-272a688fb3cb) and start prompting.
+- **Charcoal Grey** (#1E1E2B) - Primary background
+- **Midst Grey** (#F0F0F0) - Text and light surfaces
+- **Vivid Violet** (#641AE4) - Primary CTA and accents
+- **Amethyst Purple** (#9A24D2) - Secondary accents
+- **Neon Lime** (#C8F55A) - Highlights and high-priority elements
 
-Changes made via Lovable will be committed automatically to this repo.
+### Typography
 
-**Use your preferred IDE**
+- **Font Family**: Inter
+- **Weights**: 400 (Regular), 500 (Medium), 600 (Semibold), 700 (Bold), 800 (Extrabold)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 📦 Tech Stack
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- **Framework**: React 18
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Build Tool**: Vite
+- **UI Components**: Shadcn/ui
 
-Follow these steps:
+## 🛠️ Getting Started
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### Prerequisites
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+- Node.js 18+ and npm
 
-# Step 3: Install the necessary dependencies.
-npm i
+### Installation
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+1. Clone the repository
+```bash
+git clone <your-repo-url>
+cd gemex-otc-desk
+```
+
+2. Install dependencies
+```bash
+npm install
+```
+
+3. Start the development server
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+4. Open your browser and navigate to `http://localhost:8080`
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 📁 Project Structure
 
-**Use GitHub Codespaces**
+```
+src/
+├── components/
+│   ├── ui/              # Shadcn UI components
+│   ├── Navbar.tsx       # Fixed navigation with frosted glass
+│   ├── Hero.tsx         # Hero section with CTA
+│   ├── LiveRates.tsx    # Animated live trading rates
+│   ├── Features.tsx     # Feature highlights grid
+│   ├── HowItWorks.tsx   # Process steps
+│   ├── Security.tsx     # Security features
+│   ├── CTA.tsx          # Call-to-action section
+│   └── Footer.tsx       # Footer with links
+├── pages/
+│   └── Index.tsx        # Main landing page
+├── assets/              # Images and static assets
+└── index.css           # Global styles and design tokens
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 🎯 Key Sections
 
-## What technologies are used for this project?
+1. **Hero** - Bold headline with live market rates display
+2. **Features** - Six key value propositions in a grid layout
+3. **How It Works** - Three-step process visualization
+4. **Security** - Trust-building security credentials
+5. **CTA** - Final conversion section with multiple CTAs
+6. **Footer** - Links and social media
 
-This project is built with:
+## 🎨 Custom Utilities
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+- `.frosted-glass` - Backdrop blur effect for navigation
+- `.glow-primary` - Primary color glow effect
+- `.glow-accent` - Accent color glow effect
+- `.gradient-text` - Gradient text effect
+- `.animate-flicker` - Subtle opacity animation
+- `.animate-pulse-glow` - Pulsing shadow effect
 
-## How can I deploy this project?
+## 📱 Responsive Breakpoints
 
-Simply open [Lovable](https://lovable.dev/projects/2450d918-cd10-442a-8197-272a688fb3cb) and click on Share -> Publish.
+- **Mobile**: < 768px
+- **Tablet**: 768px - 1024px
+- **Desktop**: > 1024px
 
-## Can I connect a custom domain to my Lovable project?
+## 🚀 Deployment
 
-Yes, you can!
+Build for production:
+```bash
+npm run build
+```
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+The build output will be in the `dist/` directory.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## 📝 License
+
+All rights reserved - GemEx © 2025
+
+## 🤝 Support
+
+For support, email support@gemex.com or visit our website.
