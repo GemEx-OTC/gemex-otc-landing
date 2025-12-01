@@ -161,3 +161,7 @@ All colors MUST be HSL.
     }
   }
 }
+
+.debug{
+  border:1px solid red;
+}
