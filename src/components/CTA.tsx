@@ -20,7 +20,7 @@ export const CTA = () => {
         }}
       />
 
-      <div className="container mx-auto px-4 md:px-6 relative z-10">
+      <div className="container mx-auto px-6 md:px-8 lg:px-12 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -28,29 +28,11 @@ export const CTA = () => {
           transition={{ duration: 0.6 }}
           className="max-w-4xl mx-auto text-center"
         >
-          <motion.div
-            animate={{ rotate: [0, 10, -10, 0] }}
-            transition={{ duration: 4, repeat: Infinity }}
-            className="inline-block mb-6"
-          >
-            <Sparkles className="w-16 h-16 text-accent" />
-          </motion.div>
-
-          <h2 className="text-4xl md:text-6xl font-bold mb-6">
-            <span className="text-foreground">Ready to Trade with</span>
-            <br />
-            <span className="gradient-text">Institutional Speed?</span>
-          </h2>
-
-          <p className="text-xl text-muted-foreground mb-10 max-w-2xl mx-auto">
-            Join thousands of traders executing high-volume crypto trades with guaranteed 
-            payouts and instant settlements. Your institutional trading journey starts here.
-          </p>
-
+...
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button 
               size="lg" 
-              className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-10 py-7 text-lg group glow-accent"
+              className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-8 md:px-10 py-6 md:py-7 text-base md:text-lg group glow-accent"
             >
               Start Trading Now
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -58,7 +40,7 @@ export const CTA = () => {
             <Button 
               size="lg" 
               variant="outline" 
-              className="border-primary/50 hover:bg-primary/10 text-foreground font-semibold px-10 py-7 text-lg"
+              className="border-primary/50 hover:bg-primary/10 text-foreground font-semibold px-8 md:px-10 py-6 md:py-7 text-base md:text-lg"
             >
               Contact Sales
             </Button>

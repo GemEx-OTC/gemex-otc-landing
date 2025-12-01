@@ -21,7 +21,7 @@ const rateData = [
 
 export const LiveRates = () => {
   return (
-    <Card className="bg-card/50 backdrop-blur-xl border-border/50 p-8 glow-primary">
+    <Card className="bg-card/50 backdrop-blur-xl border-border/50 p-6 md:p-8 glow-primary w-full">
       <div className="flex items-center justify-between mb-6">
         <h3 className="text-2xl font-bold text-foreground">Live Market Rates</h3>
         <motion.div

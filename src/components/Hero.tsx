@@ -23,13 +23,14 @@ export const Hero = () => {
         }}
       />
 
-      <div className="container mx-auto px-4 md:px-6 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+      <div className="container mx-auto px-6 md:px-8 lg:px-12 relative z-10">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Column - Text Content */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
+            className="max-w-2xl"
           >
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -41,7 +42,7 @@ export const Hero = () => {
               <span className="text-sm font-medium text-foreground">Institutional Grade Trading</span>
             </motion.div>
 
-            <h1 className="text-5xl md:text-7xl font-bold leading-tight mb-6">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6">
               <span className="gradient-text">OTC Liquidity.</span>
               <br />
               <span className="text-foreground">Institutional Speed.</span>
@@ -49,7 +50,7 @@ export const Hero = () => {
               <span className="text-accent">Guaranteed Payout.</span>
             </h1>
 
-            <p className="text-xl text-muted-foreground mb-8 max-w-xl">
+            <p className="text-lg md:text-xl text-muted-foreground mb-8">
               The GemEx Desk offers seamless crypto-to-Naira settlement with compliance-grade 
               security and instant bank deposits. Your high-volume trade is our priority.
             </p>
@@ -57,7 +58,7 @@ export const Hero = () => {
             <div className="flex flex-col sm:flex-row gap-4">
               <Button 
                 size="lg" 
-                className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-6 text-lg group"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-6 md:px-8 py-5 md:py-6 text-base md:text-lg group"
               >
                 Get Started
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -65,7 +66,7 @@ export const Hero = () => {
               <Button 
                 size="lg" 
                 variant="outline" 
-                className="border-primary/50 hover:bg-primary/10 text-foreground font-semibold px-8 py-6 text-lg"
+                className="border-primary/50 hover:bg-primary/10 text-foreground font-semibold px-6 md:px-8 py-5 md:py-6 text-base md:text-lg"
               >
                 View Rates
               </Button>
@@ -77,6 +78,7 @@ export const Hero = () => {
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
+            className="w-full"
           >
             <LiveRates />
           </motion.div>

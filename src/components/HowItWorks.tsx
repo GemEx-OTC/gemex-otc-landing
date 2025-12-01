@@ -5,20 +5,20 @@ const steps = [
   {
     icon: UserPlus,
     number: '01',
-    title: 'Create Account',
+    title: 'Create An Account',
     description: 'Quick KYC verification. Get approved in minutes and access institutional trading.',
   },
   {
     icon: MessageSquare,
     number: '02',
-    title: 'Request Quote',
-    description: 'Submit your trade request. Our desk provides competitive rates instantly.',
+    title: 'Transfer to Your System Wallet Address',
+    description: 'Send your crypto to our secure wallet address. We monitor incoming transactions in real-time.',
   },
   {
     icon: CheckCircle,
     number: '03',
     title: 'Instant Settlement',
-    description: 'Lock in rates, complete trade. Funds hit your bank account immediately.',
+    description: 'Once confirmed, your Naira hits your bank account immediately. No delays, no hassle.',
   },
 ];
 
