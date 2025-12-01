@@ -43,16 +43,16 @@ export const Hero = () => {
             </motion.div>
 
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6">
-              <span className="gradient-text">OTC Liquidity.</span>
+              <span className="gradient-text">Sell Crypto.</span>
               <br />
-              <span className="text-foreground">Institutional Speed.</span>
+              <span className="text-foreground">Get Naira.</span>
               <br />
-              <span className="text-accent">Guaranteed Payout.</span>
+              <span className="text-accent">Instantly.</span>
             </h1>
 
             <p className="text-lg md:text-xl text-muted-foreground mb-8">
-              The GemEx Desk offers seamless crypto-to-Naira settlement with compliance-grade 
-              security and instant bank deposits. Your high-volume trade is our priority.
+              Trade large amounts of crypto with confidence. Get the best rates, instant bank transfers, 
+              and dedicated support every step of the way.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
