@@ -46,13 +46,14 @@ export const CTA = () => {
           <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto leading-relaxed">
             Experience the future of cryptocurrency trading with lightning-fast execution, 
             institutional-grade security, and the deepest liquidity in the market. 
-            Start your journey today—no credit card required.
+            Start your journey today.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button 
               size="lg" 
               className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-8 md:px-10 py-6 md:py-7 text-base md:text-lg group glow-accent"
+              onClick={() => window.open('https://app.gemexotc.com', '_blank')}
             >
               Start Trading Now
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />

@@ -41,7 +41,9 @@ export const Navbar = () => {
             </a>
           </div>
 
-          <Button className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-4 md:px-6 text-sm md:text-base">
+          <Button className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-4 md:px-6 text-sm md:text-base"
+          onClick={() => window.open('https://app.gemexotc.com', '_blank')}
+          >
             Start a Trade
           </Button>
         </div>

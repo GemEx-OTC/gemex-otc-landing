@@ -59,6 +59,7 @@ export const Hero = () => {
               <Button 
                 size="lg" 
                 className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-6 md:px-8 py-5 md:py-6 text-base md:text-lg group w-full sm:w-auto"
+                onClick={() => window.open('https://app.gemexotc.com', '_blank')}
               >
                 Get Started
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
