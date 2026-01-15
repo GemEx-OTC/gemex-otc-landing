@@ -56,7 +56,7 @@ export const Features = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-6xl font-bold mb-4">
-            <span className="gradient-text">Why Choose</span> <span className="text-foreground">GemEx OTC</span>
+            <span className="gradient-text">Why Choose</span> <span className="text-foreground">GemOTC</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
             Institutional-grade infrastructure designed for serious traders

@@ -1,4 +1,4 @@
-# GemEx OTC Desk - Landing Page
+# GemOTC Desk - Landing Page
 
 A premium, institutional-grade cryptocurrency OTC trading desk landing page built with React, TypeScript, Tailwind CSS, and Framer Motion.
 
