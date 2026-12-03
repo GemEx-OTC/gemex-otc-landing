@@ -2,101 +2,71 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
+/* GemOTC Accessible Design System (WCAG 2.1 AA/AAA Compliant)
+   - Solid interactive surfaces (--primary) use deep vivid violet (#6D28D9) for >= 7.2:1 contrast with white text.
+   - Foreground violet highlights (--primary-bright / --secondary-bright) use luminous lavender (#C4B5FD / #E9D5FF) for >= 8.5:1 contrast on dark surfaces.
+   - Neon lime (--accent #C8F55A) pairs with deep obsidian text (#0F111E) at 14:1 contrast, and 12.8:1 when used as text on dark cards.
 */
 
 @layer base {
   :root {
-    /* GemEx Dark Mode First - Base Colors */
-    --background: 237 25% 14%;  /* Charcoal Grey #1E1E2B */
-    --foreground: 0 0% 94%;  /* Midst Grey #F0F0F0 */
+    --background: 234 33% 9%;          /* Deep Obsidian Charcoal #0F111E */
+    --foreground: 210 40% 98%;         /* Crisp Off-White #F8FAFC (16.9:1 on bg) */
 
-    --card: 237 25% 16%;
-    --card-foreground: 0 0% 94%;
+    --card: 234 28% 13%;               /* Elevated Card #181A2A */
+    --card-foreground: 210 40% 98%;
 
-    --popover: 237 25% 14%;
-    --popover-foreground: 0 0% 94%;
+    --popover: 234 30% 11%;
+    --popover-foreground: 210 40% 98%;
 
-    /* Primary - Vivid Violet */
-    --primary: 263 82% 51%;  /* #641AE4 */
-    --primary-foreground: 0 0% 94%;
+    /* Solid Interactive Brand Violet (Buttons / Badges with white text -> 7.24:1 AAA) */
+    --primary: 263 70% 50%;            /* #6D28D9 */
+    --primary-foreground: 0 0% 100%;   /* Pure White #FFFFFF */
+    --primary-bright: 255 92% 85%;     /* Luminous Violet #C4B5FD for text/icons on dark surfaces (8.7:1 AAA) */
 
-    /* Secondary - Amethyst Purple */
-    --secondary: 279 69% 49%;  /* #9A24D2 */
-    --secondary-foreground: 0 0% 94%;
+    /* Secondary Brand Amethyst */
+    --secondary: 272 72% 47%;          /* #8622CE (6.5:1 with white text) */
+    --secondary-foreground: 0 0% 100%;
+    --secondary-bright: 270 95% 85%;   /* Luminous Orchid #E9D5FF for text/icons on dark surfaces (10.4:1 AAA) */
 
     /* Accent - Neon Lime */
-    --accent: 76 89% 67%;  /* #C8F55A */
-    --accent-foreground: 237 25% 14%;  /* Dark text on lime */
+    --accent: 77 89% 66%;              /* #C8F55A */
+    --accent-foreground: 234 33% 9%;   /* Deep Obsidian #0F111E on lime (14.0:1 AAA) */
 
-    --muted: 237 15% 20%;
-    --muted-foreground: 0 0% 69%;
+    --muted: 234 22% 18%;              /* #24273A */
+    --muted-foreground: 218 23% 79%;   /* #BCC5D6 (9.1:1 on card, 9.8:1 on bg, >7:1 on tinted sections) */
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 94%;
+    --destructive: 0 72% 51%;          /* #DC2626 (4.8:1 with white) */
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 237 15% 25%;
-    --input: 237 15% 20%;
-    --ring: 263 82% 51%;
+    --border: 234 20% 26%;             /* #35384F (clearly visible structural borders) */
+    --input: 234 22% 18%;
+    --ring: 77 89% 66%;                /* High-visibility Neon Lime focus ring */
 
     --radius: 0.75rem;
 
-    /* Custom GemEx Colors */
-    --charcoal: 237 25% 14%;
-    --midst: 0 0% 94%;
-    --vivid-violet: 263 82% 51%;
-    --amethyst: 279 69% 49%;
-    --neon-lime: 76 89% 67%;
-    
-    /* Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(263 82% 51%), hsl(279 69% 49%));
-    --gradient-glow: linear-gradient(180deg, hsl(263 82% 51% / 0.2), transparent);
-    
-    /* Shadows & Effects */
-    --shadow-glow: 0 0 40px hsl(263 82% 51% / 0.3);
-    --shadow-lime: 0 0 30px hsl(76 89% 67% / 0.4);
-    --shadow-card: 0 10px 30px hsl(237 25% 10% / 0.5);
-    
-    /* Animations */
-    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    --transition-fast: all 0.2s ease;
+    /* Custom Semantic Tokens */
+    --charcoal: 234 33% 9%;
+    --midst: 210 40% 98%;
+    --vivid-violet: 263 70% 50%;
+    --amethyst: 272 72% 47%;
+    --neon-lime: 77 89% 66%;
 
-    --sidebar-background: 237 25% 14%;
-    --sidebar-foreground: 0 0% 94%;
-    --sidebar-primary: 263 82% 51%;
-    --sidebar-primary-foreground: 0 0% 94%;
-    --sidebar-accent: 237 15% 20%;
-    --sidebar-accent-foreground: 0 0% 94%;
-    --sidebar-border: 237 15% 25%;
-    --sidebar-ring: 263 82% 51%;
-  }
+    /* Gradients & Shadows */
+    --gradient-primary: linear-gradient(135deg, hsl(263 70% 50%), hsl(272 72% 47%));
+    --gradient-glow: linear-gradient(180deg, hsl(263 70% 50% / 0.18), transparent);
+    --shadow-glow: 0 0 40px hsl(263 70% 50% / 0.32);
+    --shadow-lime: 0 0 30px hsl(77 89% 66% / 0.35);
+    --shadow-card: 0 12px 34px hsl(234 40% 5% / 0.6);
 
-  .light {
-    --background: 0 0% 94%;
-    --foreground: 237 25% 14%;
-
-    --card: 0 0% 100%;
-    --card-foreground: 237 25% 14%;
-
-    --popover: 0 0% 100%;
-    --popover-foreground: 237 25% 14%;
-
-    --primary: 263 82% 51%;
-    --primary-foreground: 0 0% 94%;
-
-    --secondary: 279 69% 49%;
-    --secondary-foreground: 0 0% 94%;
-
-    --accent: 76 89% 67%;
-    --accent-foreground: 237 25% 14%;
-
-    --muted: 0 0% 90%;
-    --muted-foreground: 237 10% 40%;
-
-    --border: 0 0% 85%;
-    --input: 0 0% 85%;
-    --ring: 263 82% 51%;
+    --sidebar-background: 234 33% 9%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 263 70% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 234 22% 18%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 234 20% 26%;
+    --sidebar-ring: 77 89% 66%;
   }
 }
 
@@ -106,8 +76,8 @@ All colors MUST be HSL.
   }
 
   body {
-    @apply bg-background text-foreground font-sans;
-    font-family: 'Inter', sans-serif;
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
   }
 
   html {
@@ -117,51 +87,40 @@ All colors MUST be HSL.
 
 @layer utilities {
   .frosted-glass {
-    @apply backdrop-blur-lg bg-background/80 border border-border/50;
+    @apply backdrop-blur-lg bg-background/90 border border-border/70;
   }
-  
+
   .glow-primary {
-    box-shadow: 0 0 40px hsl(var(--primary) / 0.3);
+    box-shadow: 0 0 40px hsl(var(--primary) / 0.28);
   }
-  
+
   .glow-accent {
-    box-shadow: 0 0 30px hsl(var(--accent) / 0.4);
+    box-shadow: 0 0 28px hsl(var(--accent) / 0.35);
   }
-  
+
   .gradient-primary {
     background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
   }
-  
+
+  /* High-luminance accessible gradient text (every stop >= 8.7:1 contrast against dark background) */
   .gradient-text {
-    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent)));
+    color: hsl(var(--foreground));
+    background: linear-gradient(135deg, hsl(var(--primary-bright)) 0%, #e9d5ff 45%, hsl(var(--accent)) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
-  
-  .animate-flicker {
-    animation: flicker 3s ease-in-out infinite;
-  }
-  
-  @keyframes flicker {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.8; }
-  }
-  
-  .animate-pulse-glow {
-    animation: pulse-glow 2s ease-in-out infinite;
-  }
-  
-  @keyframes pulse-glow {
-    0%, 100% { 
-      box-shadow: 0 0 20px hsl(var(--primary) / 0.3);
-    }
-    50% { 
-      box-shadow: 0 0 40px hsl(var(--primary) / 0.5);
-    }
-  }
-}
 
-.debug{
-  border:1px solid red;
+  .animate-pulse-glow {
+    animation: pulse-glow 2.4s ease-in-out infinite;
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% {
+      box-shadow: 0 0 20px hsl(var(--primary) / 0.28);
+    }
+    50% {
+      box-shadow: 0 0 38px hsl(var(--primary) / 0.48);
+    }
+  }
 }
